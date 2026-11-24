@@ -686,7 +686,7 @@
 	status = "okay";
 };
 
-&smb2370_l_e2_eusb2_repeater {
+&smb2370_l_e2 {
 	status = "okay";
 };
 
